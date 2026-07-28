@@ -91,7 +91,7 @@ document.addEventListener('paste', function(e) {
         e.preventDefault(); // Block the paste!
         e.stopPropagation();
         
-        console.warn(`[Shadow AI Radar] Blocked paste! Triggered: ${triggeredRule.name}`);
+        console.warn(`[AI Guardrail] Blocked paste! Triggered: ${triggeredRule.name}`);
         showWarningModal(triggeredRule);
         logViolation(triggeredRule);
     }

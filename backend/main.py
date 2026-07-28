@@ -5,7 +5,7 @@ from typing import List
 import uvicorn
 import datetime
 
-app = FastAPI(title="Shadow AI Radar Backend")
+app = FastAPI(title="AI Guardrail Backend")
 
 # Allow CORS for the extension
 app.add_middleware(
@@ -33,7 +33,7 @@ class TelemetryEvent(BaseModel):
 
 @app.get("/")
 def read_root():
-    return {"status": "ok", "message": "Shadow AI Radar Backend is running"}
+    return {"status": "ok", "message": "AI Guardrail Backend is running"}
 
 @app.get("/api/rules", response_model=List[DLPRule])
 def get_rules():

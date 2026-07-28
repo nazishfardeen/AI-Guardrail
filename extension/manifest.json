@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Shadow AI Radar",
+  "name": "AI Guardrail",
   "version": "1.0",
   "description": "Protects confidential data from being sent to public AI tools.",
   "permissions": [
