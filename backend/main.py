@@ -53,6 +53,24 @@ def get_rules():
             "description": "Detects generic Credit Card numbers"
         },
         {
+            "id": "rule-aadhaar",
+            "name": "Aadhaar Card Number",
+            "pattern": "\\b[2-9]\\d{3}[ -]?\\d{4}[ -]?\\d{4}\\b",
+            "description": "Detects Indian Aadhaar Card numbers"
+        },
+        {
+            "id": "rule-pan",
+            "name": "PAN Card Number",
+            "pattern": "\\b[A-Z]{5}\\d{4}[A-Z]\\b",
+            "description": "Detects Indian Permanent Account Numbers (PAN)"
+        },
+        {
+            "id": "rule-indian-phone",
+            "name": "Indian Phone Number",
+            "pattern": "\\b(?:\\+91[-.\\s]?)?[6-9]\\d{9}\\b",
+            "description": "Detects Indian mobile phone numbers"
+        },
+        {
             "id": "rule-api-key",
             "name": "Generic API Key",
             "pattern": "(?i)(api[_-]?key|secret[_-]?key|access[_-]?token)[\"']?\\s*[:=]\\s*[\"']?[a-zA-Z0-9\\-_]{16,}",
