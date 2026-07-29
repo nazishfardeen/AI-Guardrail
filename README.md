@@ -1,6 +1,6 @@
 # AI Guardrail 🛡️
 
-**AI Guardrail** (formerly Shadow AI Radar) is a Data Loss Prevention (DLP) solution designed to detect, warn, and steer employees away from pasting confidential data into unauthorized public Generative AI tools like ChatGPT, Claude, and Gemini.
+**AI Guardrail** is a Data Loss Prevention (DLP) solution designed to detect, warn, and steer employees away from pasting confidential data into unauthorized public Generative AI tools like ChatGPT, Claude, and Gemini.
 
 This project uses a hybrid architecture:
 1.  **Browser Extension:** A lightweight Manifest V3 extension that monitors text inputs and pastes on AI platforms and uses local Regex rules to intercept sensitive data before it hits the network.
